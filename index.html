@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днем Рождения!</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+<body>
+
+    <div class="container ">
+
+        <div class="photos ">
+            <img src="WhatsApp Image 2026-06-14 at 20.13.42.jpeg">
+            <img src="WhatsApp Image 2026-06-14 at 20.13.43.jpeg">
+            <img src="WhatsApp Image 2026-06-14 at 20.15.09.jpeg">
+        </div>
+
+        <div class="center ">
+
+            <h1 class="title"> С 18-летием черный! 🎉</h1>
+            <p class="subtitle">Армия ждет тебя!</p>
+
+            <div class="cards ">
+
+                <div class="card " onclick="openBirthday() ">
+                    🎂<br>Поздравление
+                </div>
+
+                <div class="card " onclick="openArmy() ">
+                    🪖<br>Повестка
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="photos ">
+            <img src="WhatsApp Image 2026-06-14 at 20.15.40.jpeg">
+            <img src="WhatsApp Image 2026-06-14 at 20.16.12.jpeg">
+            <img src="WhatsApp Image 2026-06-14 at 20.30.33.jpeg">
+        </div>
+
+    </div>
+
+    <!-- Поздравление -->
+
+    <div class="modal " id="birthdayModal ">
+        <div class="modal-content ">
+            <h2>🎉 Поздравляю с днем рождение! </h2>
+
+            <p style="margin-top:20px;line-height:1.8 ">
+                Черный, поздравляю тебя с Днём рождения и с 18-летием! 🎉 Желаю тебе всего самого хорошего в этом мире. Чтобы ты не болел, поступил в универ на грант и нашёл отличную девушку, которая будет любить тебя таким, какой ты есть, и всегда будет тебе верна.
+                Сколько бы ни было проблем на твоём пути, ты обязательно пройдёшь через них, и всё будет заебись. Главное — не останавливаться и двигаться к своим целям. Извини, если между нами когда-то были обиды. Спасибо тебе за всё. Спасибо, что ты
+                есть. Лучший друг ❤️
+
+            </p>
+
+            <button class="close " onclick="closeAll() ">
+            Закрыть
+        </button>
+        </div>
+    </div>
+
+    <!-- Повестка -->
+
+    <div class="modal " id="armyModal ">
+        <div class="modal-content ">
+
+            <img src="рядавой ташак.jpeg">
+
+            <h2>🪖 ПОВЕСТКА</h2>
+
+            <p style="margin-top:20px;line-height:1.8">
+
+                Министерство обороны сообщает:
+
+                <br><br> После тщательной проверки было установлено, что гражданин обладает следующими навыками:
+
+                <br><br> 1. Умение стрелять в CS2
+                <br> 2. сосать на уровне Strogo
+
+
+
+                <br><br> В связи с этим Вы подлежите немедленному призыву в ряды армии.
+
+                <br><br> Причина призыва:
+
+                <br> "Первое умение — стрелять, самое главное. А второе — сосать нужно будет, когда попадёшь в плен."
+
+                <br><br> Дата явки: Сегодня.
+                <br> Время явки: Без опозданий.
+
+            </p>
+
+            <button class="close " onclick="closeAll() ">
+            Закрыть
+        </button>
+
+        </div>
+    </div>
+
+    <script>
+        function openBirthday() {
+            document.getElementById("birthdayModal ").style.display = "flex ";
+        }
+
+        function openArmy() {
+            document.getElementById("armyModal ").style.display = "flex ";
+        }
+
+        function closeAll() {
+            document.getElementById("birthdayModal ").style.display = "none ";
+            document.getElementById("armyModal ").style.display = "none ";
+        }
+    </script>
+
+</body>
+
+</html>
